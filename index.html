@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habit Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Habit Tracker</h1>
+      <div class="week-nav">
+        <button class="nav-btn" id="prevWeek" aria-label="Previous week">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <span class="current-week" id="currentWeekLabel"></span>
+        <button class="nav-btn" id="nextWeek" aria-label="Next week">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+        <button class="today-btn" id="todayBtn">Today</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="add-habit">
+        <input type="text" id="newHabitInput" placeholder="Add a new habit..." maxlength="50">
+        <button class="add-btn" id="addHabitBtn">Add</button>
+      </div>
+
+      <div class="grid-container" id="gridContainer">
+        <div class="empty-state" id="emptyState">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+          <p>No habits yet</p>
+          <span>Add your first habit above to get started</span>
+        </div>
+
+        <div class="habit-grid" id="habitGrid"></div>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-overlay" id="editModal">
+    <div class="modal">
+      <h3>Edit Habit</h3>
+      <input type="text" id="editHabitInput">
+      <div class="modal-actions">
+        <button class="cancel-btn" id="cancelEdit">Cancel</button>
+        <button class="save-btn" id="saveEdit">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
