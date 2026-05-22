@@ -5,7 +5,6 @@ A weekly habit tracker with streak tracking. Built with vanilla HTML/CSS/JS.
 ## Run
 
 ```bash
-# Just open index.html in any browser
 open index.html
 ```
 
